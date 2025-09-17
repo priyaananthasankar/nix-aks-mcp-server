@@ -9,7 +9,7 @@ nix-env -f https://github.com/priyaananthasankar/nix-aks-mcp-server/archive/main
 
 # Using nix-shell
 nix-shell -p 'with import <nixpkgs> {}; callPackage (fetchFromGitHub {
-  owner = "YOUR_USERNAME";
+  owner = "priyaananthasankar";
   repo = "nix-aks-mcp-server";
   rev = "main";
   sha256 = "0000000000000000000000000000000000000000000000000000";
